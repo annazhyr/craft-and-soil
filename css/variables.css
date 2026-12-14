@@ -1,0 +1,30 @@
+:root {
+  --color-bg: #FFF4EC;
+  --color-text: #302B27;
+  --color-accent: #BF7F2C;
+  --color-muted: #765B53;
+  --color-white: #FFFFFF;
+  --color-accent-hover: #A96D25;
+  --color-border: #E5D8CE;
+
+  --font-title: 'Raleway', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+
+  --font-size-h1: 48px;
+  --font-size-h2: 32px;
+  --font-size-h3: 24px;
+  --font-size-large: 18px;
+  --font-size-base: 16px;
+  --font-size-small: 13px;
+
+  --step: 8px;
+
+  --container-width: 1200px;
+
+  --border-width: 1px;
+  --border-radius: 8px;
+  --button-radius: 24px;
+
+  --transition-duration: 0.25s;
+  --animation-duration: 0.6s;
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ВАШ-ЛОГІН.github.io/craft-and-soil/sitemap.xml
