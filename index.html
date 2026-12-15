@@ -119,11 +119,39 @@
       Наші продукти
     </h2>
 
+    <div class="row justify-content-center mb-4">
+      <div class="col-12 col-md-8 col-lg-6">
+        <label for="product-search" class="form-label">
+          Пошук товарів
+        </label>
+
+        <input
+          type="search"
+          class="form-control"
+          id="product-search"
+          placeholder="Введіть назву продукту..."
+          aria-label="Пошук товарів у каталозі"
+        >
+      </div>
+    </div>
+
+    <p id="search-status"
+       class="text-center visually-hidden"
+       role="status"
+       aria-live="polite">
+    </p>
+
+    <p id="search-empty"
+       class="text-center"
+       hidden>
+      На жаль, товарів за вашим запитом не знайдено.
+    </p>
+
     <!-- Сітка Bootstrap -->
     <div class="row g-4">
 
       <!-- Перша картка -->
-      <div class="col-12 col-md-6 col-lg-4">
+      <div class="col-12 col-md-6 col-lg-4" data-product-card>
         <article class="card product-card h-100 shadow-sm">
 
           <img src="images/cheese.jpg"
@@ -156,7 +184,7 @@
       </div>
 
       <!-- Друга картка -->
-      <div class="col-12 col-md-6 col-lg-4">
+      <div class="col-12 col-md-6 col-lg-4" data-product-card>
         <article class="card product-card h-100 shadow-sm">
 
           <img src="images/milk.jpg"
@@ -189,7 +217,7 @@
       </div>
 
       <!-- Третя картка -->
-      <div class="col-12 col-md-6 col-lg-4">
+      <div class="col-12 col-md-6 col-lg-4" data-product-card>
         <article class="card product-card h-100 shadow-sm">
 
           <img src="images/meat.jpg"
@@ -425,6 +453,8 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+
+<script src="js/search.js"></script>
 
 </body>
 </html>
