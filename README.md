@@ -128,12 +128,7 @@ craft-and-soil-rgr/
 
 
 
-https://USERNAME.github.io/craft-and-soil/
-
-
-
-Замість `USERNAME` необхідно використовувати ім'я облікового запису GitHub власника репозиторію.
-
+https://annazhyr.github.io/craft-and-soil/
 
 
 \## SEO та індексація
